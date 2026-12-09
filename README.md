@@ -1,5 +1,7 @@
 # AI Job Matcher
 
+![AI Job Matcher overview](docs/overview.png)
+
 A personal job-search data pipeline: it collects job postings from several sources, filters and scores them against a structured CV dataset, and generates tailored CVs and cover letters with an LLM. A verification layer stops the model from inventing experience.
 
 I built it for my own job search as a new graduate. Over five weeks it processed **17,500+ postings** and tracked **280+ applications**. It runs every weekday morning on a scheduler.
