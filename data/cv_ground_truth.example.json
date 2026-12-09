@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "aciklama": "ÖRNEK aday (kurgusal). Gerçek kullanım için data/cv_ground_truth.json olarak kopyalayıp kendi bilgilerinle doldur. Model YALNIZCA bu dosyadaki bilgileri kullanır.",
+    "sahiplik_seviyeleri": {
+      "dogrudan": "Aday işi bizzat yaptı/teslim etti. Aktif fiil kullanılabilir.",
+      "ortak": "Ekiple birlikte yapıldı. 'Co-', 'with a team' gibi ortaklık ifadesi korunmalı.",
+      "destek": "Ekibe destek verildi. Sahiplik iddia edilemez; somut iş nesnesiyle anlatılır.",
+      "gozlem": "Gözlem/öğrenme. Liderlik veya teslimat iddiası YASAK."
+    }
+  },
+  "kisisel": {
+    "ad_soyad": "Ada Yılmaz",
+    "unvan_cv": "Computer Engineer",
+    "email": "ada@example.com",
+    "telefon": "+90 500 000 0000",
+    "konum": "İstanbul, Türkiye",
+    "relokasyon": "Open to relocation",
+    "vize_durumu": null,
+    "linkler": {
+      "linkedin": "https://linkedin.com/in/example",
+      "github": "https://github.com/example"
+    }
+  },
+  "profil_ozeti": "Computer Engineering graduate combining a software foundation with business analysis. Experienced in requirements gathering, process mapping and exploratory data analysis.",
+  "egitim": [
+    {
+      "kurum": "Example University",
+      "derece": "B.Sc. in Computer Engineering",
+      "baslangic": "2020-09",
+      "bitis": "2024-06",
+      "gno": "3.10 / 4.00",
+      "konum": "İstanbul, Türkiye"
+    }
+  ],
+  "deneyim_ozeti": {
+    "tam_zamanli_deneyim_yili": 0,
+    "staj_sayisi": 2,
+    "toplam_staj_suresi_ay_yaklasik": 5
+  },
+  "stajlar": [
+    {
+      "kurum": "Example Retail Co.",
+      "rol": "Business Analyst Intern",
+      "konum": "İstanbul, Türkiye",
+      "baslangic": "2024-07",
+      "bitis": "2024-09",
+      "sure_ay": 3,
+      "maddeler": [
+        {
+          "metin": "Mapped 3 order-fulfilment workflows with operations and IT teams.",
+          "sahiplik": "ortak"
+        },
+        {
+          "metin": "Prepared weekly sales datasets in SQL and Excel for the reporting team.",
+          "sahiplik": "destek"
+        }
+      ]
+    },
+    {
+      "kurum": "Example Software Ltd.",
+      "rol": "Software Engineer Intern",
+      "konum": "Remote",
+      "baslangic": "2023-07",
+      "bitis": "2023-08",
+      "sure_ay": 2,
+      "maddeler": [
+        {
+          "metin": "Participated in Scrum ceremonies and documented feature requirements.",
+          "sahiplik": "destek"
+        }
+      ]
+    }
+  ],
+  "projeler": [
+    {
+      "ad": "Inventory Forecast Dashboard",
+      "baslangic": "2024-01",
+      "bitis": "2024-05",
+      "metin": "Built a Python and Power BI dashboard that forecasts weekly stock levels for 120 products.",
+      "sahiplik": "dogrudan"
+    }
+  ],
+  "beceriler": {
+    "cv_kanitli": {
+      "temel_yetkinlikler": [
+        "Business Analysis",
+        "Requirements Gathering",
+        "Process Mapping",
+        "Agile/Scrum Methodologies"
+      ],
+      "araclar": [
+        "Jira",
+        "Git",
+        "Power BI",
+        "MS Office Suite (Excel)"
+      ],
+      "teknik_ve_veri": [
+        "Python",
+        "Pandas",
+        "SQL",
+        "Data Visualization",
+        "Exploratory Data Analysis (EDA)"
+      ]
+    },
+    "beyan_cv_disi": {
+      "not_kanitlanmamis": [
+        "Airflow"
+      ]
+    }
+  },
+  "programlar": [
+    {
+      "ad": "Data Analytics Bootcamp | Example Academy",
+      "tarih": "2024-02",
+      "saat": 60,
+      "aciklama": "Completed hands-on coursework on SQL, data cleaning and dashboard design."
+    }
+  ],
+  "sertifikalar": [
+    {
+      "ad": "Example SQL Certificate",
+      "yil": 2024,
+      "saat": 20
+    }
+  ],
+  "diller": [
+    {
+      "dil": "English",
+      "seviye": "Professional working proficiency"
+    },
+    {
+      "dil": "Turkish",
+      "seviye": "Native"
+    }
+  ],
+  "gonulluluk": [
+    {
+      "rol": "Volunteer Tutor",
+      "kurum": "Example Foundation",
+      "tarih": "2022-2024"
+    }
+  ],
+  "hobiler": []
+}

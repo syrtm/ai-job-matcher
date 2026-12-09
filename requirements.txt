@@ -1,0 +1,7 @@
+anthropic>=0.40.0
+pydantic>=2.7
+rich>=13.7
+python-dotenv>=1.0
+flask>=3.0
+markdown>=3.5
+pypdf>=4.0

@@ -1,0 +1,12 @@
+# Kişisel veri ve çıktılar: asla repoya girmez
+.env
+data/*
+!data/*.example.json
+!data/ats_companies.json
+outputs/
+jobs/
+prep/
+assets/photo*
+__pycache__/
+*.pyc
+.claude/
