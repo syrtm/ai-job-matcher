@@ -1,0 +1,4 @@
+{
+  "_aciklama": "Türkçe CV için cv_ground_truth.json'daki İngilizce metinlerin birebir çevirisi (render-cv --lang tr). Anahtar: İngilizce metin, değer: Türkçe karşılığı.",
+  "metin": {"Computer Engineer": "Bilgisayar Mühendisi", "Open to relocation": "Taşınmaya açık"}
+}
