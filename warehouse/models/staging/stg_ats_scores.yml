@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_ats_scores
+    description: "CV başına tek ATS puanı (en güncel)."
+    columns:
+      - name: slug
+        tests: [unique, not_null]
+      - name: ats_score
+        tests: [not_null]

@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_applications
+    description: "Başvurular; temizlenmiş tipler ve türetilmiş kanal/sonuç bayrakları."
+    columns:
+      - name: application_id
+        tests: [unique, not_null]
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['hazırlandı', 'başvuruldu', 'dönüş', 'mülakat', 'teklif', 'red', 'vazgeçildi', 'kapandı']
+      - name: market
+        tests: [not_null]
+      - name: market_group
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['TR', 'Global', 'Kamu', 'Remote']

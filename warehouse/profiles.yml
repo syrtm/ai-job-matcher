@@ -1,0 +1,8 @@
+# Yerel profil: dbt komutlarını warehouse klasöründe --profiles-dir . ile çalıştır.
+jobmatcher_warehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: jobmatcher.duckdb
+      threads: 4
