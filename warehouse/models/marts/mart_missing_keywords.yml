@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: mart_missing_keywords
+    description: "Becerilere göre kaç CV'de eksik kaldığı."
+    columns:
+      - name: keyword
+        tests: [unique, not_null]
+      - name: cv_count
+        tests: [not_null]

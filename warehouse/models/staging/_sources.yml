@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "load_raw.py'nin iş arama aracının dosyalarından yüklediği ham tablolar (tüm kolonlar metin)."
+    schema: raw
+    tables:
+      - name: applications
+        description: "data/basvurular.csv: hazırlanan ve yapılan her başvuru."
+      - name: candidates
+        description: "outputs/daily/<tarih>/candidates.json: kod filtresini geçen ham adaylar."
+      - name: daily_scans
+        description: "Günlük tarama özeti (kaynak bazında taranan, LinkedIn istek/429 sayıları)."
+      - name: eliminations
+        description: "Günlük eleme nedenleri ve sayıları."
+      - name: ats_scores
+        description: "Her uyarlanmış CV'nin ATS puanı ve eksik anahtar kelimeleri."
+      - name: seen_jobs
+        description: "data/seen_jobs.json: sistemin gördüğü her ilan ve ilk görülme tarihi."

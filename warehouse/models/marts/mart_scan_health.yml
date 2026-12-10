@@ -1,0 +1,8 @@
+version: 2
+
+models:
+  - name: mart_scan_health
+    description: "Gün başına tarama sağlığı ve eleme dağılımı."
+    columns:
+      - name: scan_date
+        tests: [unique, not_null]

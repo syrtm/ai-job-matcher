@@ -1,0 +1,18 @@
+name: jobmatcher_warehouse
+version: "1.0.0"
+config-version: 2
+profile: jobmatcher_warehouse
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  jobmatcher_warehouse:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts

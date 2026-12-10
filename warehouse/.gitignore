@@ -1,0 +1,8 @@
+*.duckdb
+*.duckdb.wal
+.user.yml
+dbt_packages/
+exports/
+logs/
+powerbi/*.pbix
+target/

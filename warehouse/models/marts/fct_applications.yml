@@ -1,0 +1,8 @@
+version: 2
+
+models:
+  - name: fct_applications
+    description: "Başvuru başına bir satır; ATS puanı ve ilan bilgisiyle zenginleştirilmiş."
+    columns:
+      - name: application_id
+        tests: [unique, not_null]

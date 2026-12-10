@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_candidates
+    description: "Kod filtresini geçen adaylar; her ilan bir kez (ilk görüldüğü gün)."
+    columns:
+      - name: job_url
+        tests: [unique, not_null]
+      - name: scan_date
+        tests: [not_null]

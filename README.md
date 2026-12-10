@@ -82,6 +82,7 @@ Python 3.11 · Anthropic API (structured output via Pydantic models) · Flask ·
 | `src/render_cv.py`, `src/letter.py` | HTML/PDF rendering for CVs and cover letters |
 | `src/tracker.py` | Application tracker and follow-up logic |
 | `app.py`, `web/index.html` | Local dashboard (only accepts localhost / Tailscale addresses) |
+| `warehouse/` | DuckDB + dbt analytics layer on the pipeline's outputs: 9 models, 18 tests, findings in [`warehouse/README.md`](warehouse/README.md) |
 
 ## Run it
 
